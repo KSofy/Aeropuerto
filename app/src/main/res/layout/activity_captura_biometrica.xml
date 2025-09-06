@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".CapturaBiometricaActivity">
+
+    <TextView
+        android:id="@+id/tvTituloBiometria"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Captura Biométrica"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="48dp"/>
+
+    <Button
+        android:id="@+id/btnCapturarHuella"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Capturar Huella"
+        app:layout_constraintTop_toBottomOf="@id/tvTituloBiometria"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="32dp"
+        android:layout_marginStart="32dp"
+        android:layout_marginEnd="32dp"/>
+
+    <TextView
+        android:id="@+id/tvHuellaStatus"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Huella no capturada"
+        android:textSize="14sp"
+        app:layout_constraintTop_toBottomOf="@id/btnCapturarHuella"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="8dp"/>
+
+    <Button
+        android:id="@+id/btnCapturarIris"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Capturar Iris"
+        app:layout_constraintTop_toBottomOf="@id/tvHuellaStatus"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="24dp"
+        android:layout_marginStart="32dp"
+        android:layout_marginEnd="32dp"/>
+
+    <TextView
+        android:id="@+id/tvIrisStatus"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Iris no capturado"
+        android:textSize="14sp"
+        app:layout_constraintTop_toBottomOf="@id/btnCapturarIris"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="8dp"/>
+
+    <Button
+        android:id="@+id/btnProcesar"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Procesar Autenticación"
+        app:layout_constraintTop_toBottomOf="@id/tvIrisStatus"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="32dp"
+        android:layout_marginStart="32dp"
+        android:layout_marginEnd="32dp"/>
+
+    <TextView
+        android:id="@+id/tvTiempo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Tiempo de procesamiento: -"
+        android:textSize="14sp"
+        app:layout_constraintTop_toBottomOf="@id/btnProcesar"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="16dp"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
+
